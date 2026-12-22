@@ -164,35 +164,35 @@ ans2 = st.text_input(
 )
 ans3 = st.text_input(
     "ข้อ 3: I eat a sweet w _ t _ r m _ l _ n on a hot day. 🍉",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans3_val,
 )
 ans4 = st.text_input(
     "ข้อ 4: Look at the red c _ _ r r y on the cake. 🍒",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans4_val,
 )
 ans5 = st.text_input(
     "ข้อ 5: I drink a glass of o _ _ n g e juice. 🍊",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans5_val,
 )
 ans6 = st.text_input(
     "ข้อ 6: I eat a yellow m _ _ g o in the morning. 🥭",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans6_val,
 )
 ans7 = st.text_input(
     "ข้อ 7: I write my name with a blue p _ n. ✏️",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans7_val,
 )
 ans8 = st.text_input(
     "ข้อ 8: I like to read fun b _ _ k s at school. 📚",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans8_val,
 )
 ans9 = st.text_input(
     "ข้อ 9: Dad drives a fast c _ r to work. 🚗",
-    value=st.session_state.ans1_val,
+    value=st.session_state.ans9_val,
 )
 ans10 = st.text_input(
     "ข้อ 10: Mom talks on her p _ _ n e every day. 📱",
-    value=st.session_state.ans2_val,
+    value=st.session_state.ans10_val,
 )
 
 # อัปเดตค่าล่าสุดเข้าตัวแปร
